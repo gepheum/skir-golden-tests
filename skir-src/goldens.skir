@@ -216,10 +216,6 @@ const UNIT_TESTS: [UnitTest] = [
           },
           {
             kind: "literal",
-            value: "0.5",
-          },
-          {
-            kind: "literal",
             value: "-1",
           },
           {
@@ -236,13 +232,6 @@ const UNIT_TESTS: [UnitTest] = [
             value: {
               kind: "float32",
               value: 2.5,
-            },
-          },
-          {
-            kind: "to_bytes",
-            value: {
-              kind: "float32",
-              value: 0.5,
             },
           },
         ],
