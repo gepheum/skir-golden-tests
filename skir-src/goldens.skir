@@ -216,6 +216,10 @@ const UNIT_TESTS: [UnitTest] = [
           },
           {
             kind: "literal",
+            value: "0.5",
+          },
+          {
+            kind: "literal",
             value: "-1",
           },
           {
@@ -232,6 +236,13 @@ const UNIT_TESTS: [UnitTest] = [
             value: {
               kind: "float32",
               value: 2.5,
+            },
+          },
+          {
+            kind: "to_bytes",
+            value: {
+              kind: "float32",
+              value: 0.5,
             },
           },
         ],
@@ -2618,6 +2629,55 @@ const UNIT_TESTS: [UnitTest] = [
             },
           },
         },
+        keep_unrecognized: false,
+      },
+    },
+  },
+  {
+    test_number: 1101,
+    assertion: {
+      kind: "reserialize_value",
+      value: {|
+        value: {
+          kind: "bool_optional",
+          value: false,
+        },
+        expected_dense_json: [
+          "0",
+        ],
+        expected_readable_json: [
+          "false",
+        ],
+        expected_bytes: [
+          "hex:736b697200",
+        ],
+      |},
+    },
+  },
+  {
+    test_number: 1102,
+    assertion: {
+      kind: "enum_b_from_json_is_wrapper_b",
+      value: {
+        actual: {
+          kind: "literal",
+          value: '"b"',
+        },
+        expected: "",
+        keep_unrecognized: true,
+      },
+    },
+  },
+  {
+    test_number: 1103,
+    assertion: {
+      kind: "enum_b_from_json_is_wrapper_b",
+      value: {
+        actual: {
+          kind: "literal",
+          value: '"b"',
+        },
+        expected: "",
         keep_unrecognized: false,
       },
     },
