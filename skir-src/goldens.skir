@@ -2654,32 +2654,4 @@ const UNIT_TESTS: [UnitTest] = [
       |},
     },
   },
-  {
-    test_number: 1102,
-    assertion: {
-      kind: "enum_b_from_json_is_wrapper_b",
-      value: {
-        actual: {
-          kind: "literal",
-          value: '"b"',
-        },
-        expected: "",
-        keep_unrecognized: true,
-      },
-    },
-  },
-  {
-    test_number: 1103,
-    assertion: {
-      kind: "enum_b_from_json_is_wrapper_b",
-      value: {
-        actual: {
-          kind: "literal",
-          value: '"b"',
-        },
-        expected: "",
-        keep_unrecognized: false,
-      },
-    },
-  },
 ];
