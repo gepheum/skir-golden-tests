@@ -2864,11 +2864,8 @@ const UNIT_TESTS: [UnitTest] = [
       kind: "enum_b_from_json_is_wrapper_b",
       value: {
         actual: {
-          kind: "to_readable_json",
-          value: {
-            kind: "enum_a",
-            value: "a",
-          },
+          kind: "literal",
+          value: "\"b\"",
         },
         expected: "",
         keep_unrecognized: true,
